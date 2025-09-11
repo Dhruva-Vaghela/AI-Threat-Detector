@@ -1,0 +1,14 @@
+2025-09-11 05:34:31,664 - cyber_threat_detector - INFO - Threat Detection Orchestrator initialized
+2025-09-11 05:34:31,664 - cyber_threat_detector - INFO - Training new ML model...
+2025-09-11 05:35:22,289 - cyber_threat_detector - INFO - ML model training completed successfully
+2025-09-11 05:42:37,873 - cyber_threat_detector - INFO - Threat Detection Orchestrator initialized
+2025-09-11 05:42:37,895 - cyber_threat_detector - INFO - Loaded existing model from models/threat_model.pkl
+2025-09-11 05:42:38,941 - cyber_threat_detector - ERROR - Error processing data: Vectorizer not fitted. Call fit_transform_logs first.
+2025-09-11 05:43:10,279 - cyber_threat_detector - INFO - Threat Detection Orchestrator initialized
+2025-09-11 05:43:10,279 - cyber_threat_detector - INFO - Training new ML model...
+2025-09-11 05:44:02,304 - cyber_threat_detector - INFO - ML model training completed successfully
+2025-09-11 05:45:12,905 - cyber_threat_detector - INFO - Threat Detection Orchestrator initialized
+2025-09-11 05:45:12,926 - cyber_threat_detector - INFO - Loaded model and preprocessors from models/threat_model.pkl
+2025-09-11 05:45:13,970 - cyber_threat_detector - ERROR - Error processing data: X has 79 features, but IsolationForest is expecting 80 features as input.
+2025-09-11 05:45:40,395 - cyber_threat_detector - INFO - Threat Detection Orchestrator initialized
+2025-09-11 05:45:40,419 - cyber_threat_detector - INFO - Loaded model and preprocessors from models/threat_model.pkl

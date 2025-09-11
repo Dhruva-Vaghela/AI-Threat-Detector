@@ -1,0 +1,29 @@
+{
+  "log_level": "INFO",
+  "log_file": "logs/threat_detector.log",
+  "model_path": "models/threat_model.pkl",
+  "min_risk_threshold": 70.0,
+  "tfidf_max_features": 500,
+  "processing_interval": 30,
+  "buffer_size": 1000,
+  "auto_train": true,
+  "training_interval_hours": 24,
+  "data_retention_days": 30,
+  "enable_threat_feeds": true,
+  "dashboard_port": 8501,
+  "threat_intelligence": {
+    "virustotal_api_key": "",
+    "abuseipdb_api_key": "",
+    "enable_mock_data": true
+  },
+  "alerting": {
+    "email_notifications": false,
+    "webhook_url": "",
+    "max_alerts_per_hour": 100
+  },
+  "ml_model": {
+    "contamination": 0.1,
+    "ensemble_models": ["isolation_forest", "autoencoder"],
+    "retrain_threshold_days": 7
+  }
+}
