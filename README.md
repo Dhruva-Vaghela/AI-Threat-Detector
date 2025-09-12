@@ -12,6 +12,16 @@ A real-time cybersecurity monitoring system that uses machine learning to detect
 - Member 3 – Nisarg Priyadarshi [GSFC University]  
 - Member 4 – Laksh Mehra [ITM SLS Baroda University] 
 
+## 🎯 Objective
+The objective of this project is to design and implement an **AI-Driven Cyber Threat Detection System** that can:  
+
+- Continuously monitor system logs, processes, and network activity in real time.  
+- Apply machine learning models (Isolation Forest, Autoencoders,MLPRegressor) to detect anomalies and unusual behavior.  
+- Assign risk scores based on severity thresholds to prioritize alerts effectively.  
+- Integrate external threat intelligence sources (e.g., VirusTotal, AbuseIPDB) for enhanced detection.  
+- Provide an interactive Streamlit dashboard for live visualization and incident monitoring.  
+- Reduce false positives while ensuring faster and more accurate threat detection.  
+
 
 ## Features
 
