@@ -479,7 +479,7 @@ def main():
     models['alert_processor'].min_risk_threshold = risk_threshold
     
     # Main dashboard tabs
-    tab1, tab2, tab3, tab4 = st.tabs(["🏠 Overview", "📊 System Metrics", "🚨 Alerts", "📋 Logs"])
+    tab1,tab2, tab3 = st.tabs(["🏠 Overview", "🚨 Alerts", "📋 Logs"])
     
     # Process real-time data
     with st.spinner("Processing real-time data..."):
@@ -539,24 +539,24 @@ def main():
         st.subheader("System Health")
         create_metrics_dashboard(metrics, key_prefix="overview_")
     
-    with tab2:
-        st.header("System Metrics")
-        create_metrics_dashboard(metrics, key_prefix="metrics_")
+    # with tab2:
+    #     st.header("System Metrics")
+    #     create_metrics_dashboard(metrics, key_prefix="metrics_")
         
-        # Additional metrics details
-        if metrics:
-            st.subheader("Detailed Metrics")
+    #     # Additional metrics details
+    #     if metrics:
+    #         st.subheader("Detailed Metrics")
             
-            # Create expandable sections for each metric type
-            for metric in metrics:
-                metric_type = metric.get('metric_type', 'unknown')
+    #         # Create expandable sections for each metric type
+    #         for metric in metrics:
+    #             metric_type = metric.get('metric_type', 'unknown')
                 
-                with st.expander(f"{metric_type.title()} Metrics"):
-                    # Display metric data as JSON
-                    display_data = {k: v for k, v in metric.items() if k != 'timestamp'}
-                    st.json(display_data)
+    #             with st.expander(f"{metric_type.title()} Metrics"):
+    #                 # Display metric data as JSON
+    #                 display_data = {k: v for k, v in metric.items() if k != 'timestamp'}
+    #                 st.json(display_data)
     
-    with tab3:
+    with tab2:
         st.header("Security Alerts")
         create_alerts_dashboard(alerts, risk_assessments)
         
@@ -574,25 +574,25 @@ def main():
                 alert_id = selected_alert.split(':')[0]
                 alert = next((a for a in alerts if a.alert_id == alert_id), None)
                 
-                if alert:
-                    col1, col2, col3 = st.columns(3)
+                # if alert:
+                #     col1, col2, col3 = st.columns(3)
                     
-                    with col1:
-                        if st.button("✅ Acknowledge"):
-                            alert.acknowledge("dashboard_user", "Acknowledged via dashboard")
-                            st.success("Alert acknowledged!")
+                #     with col1:
+                #         if st.button("✅ Acknowledge"):
+                #             alert.acknowledge("dashboard_user", "Acknowledged via dashboard")
+                #             st.success("Alert acknowledged!")
                     
-                    with col2:
-                        if st.button("🔍 Investigate"):
-                            alert.start_investigation("dashboard_user")
-                            st.success("Investigation started!")
+                #     with col2:
+                #         if st.button("🔍 Investigate"):
+                #             alert.start_investigation("dashboard_user")
+                #             st.success("Investigation started!")
                     
-                    with col3:
-                        if st.button("✅ Resolve"):
-                            alert.resolve("dashboard_user", "Resolved via dashboard")
-                            st.success("Alert resolved!")
+                #     with col3:
+                #         if st.button("✅ Resolve"):
+                #             alert.resolve("dashboard_user", "Resolved via dashboard")
+                #             st.success("Alert resolved!")
     
-    with tab4:
+    with tab3:
         st.header("System Logs")
         create_logs_dashboard(logs)
     
