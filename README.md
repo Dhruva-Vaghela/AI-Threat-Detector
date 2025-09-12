@@ -68,7 +68,7 @@ python main.py
 ## Project Structure
 
 ```
-DAIICT/
+Ai_Threat_Detector/
 ├── ingestion/          # Data collection modules
 ├── preprocessing/      # Data normalization and feature extraction
 ├── ml_models/         # Machine learning inference
