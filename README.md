@@ -1,6 +1,17 @@
+
 # AI-Driven Cyber Threat Detection System
 
 A real-time cybersecurity monitoring system that uses machine learning to detect anomalies in system logs and metrics.
+
+## 👥 Team Details
+**Team Name: AI SQUAD** 
+
+**Members**:  
+- Member 1 – Dhruva Vaghela [GSFC University] 
+- Member 2 – Krishna Patel [GSFC University] 
+- Member 3 – Nisarg Priyadarshi [GSFC University]  
+- Member 4 – Laksh Mehra [ITM SLS Baroda University] 
+
 
 ## Features
 
@@ -9,6 +20,23 @@ A real-time cybersecurity monitoring system that uses machine learning to detect
 - **Risk Assessment**: Converts anomaly scores to actionable risk levels
 - **Interactive Dashboard**: Streamlit-based visualization with live updates
 - **Modular Architecture**: Easy to extend and customize
+
+## 🛠️ Tech Stack
+
+- **Language**: Python  
+- **Frontend/Dashboard**: Streamlit  
+- **Machine Learning**: scikit-learn (Isolation Forest, Autoencoder, MLPRegressor)  
+- **Data Processing**: Pandas, NumPy  
+- **Visualization**: Plotly  
+- **System Monitoring**: psutil, watchdog  
+- **Text Processing**: TF-IDF Vectorization (scikit-learn)  
+- **External APIs**: requests (VirusTotal, AbuseIPDB integration)  
+- **Model Persistence**: joblib  
+- **Configuration**: JSON-based config management  
+- **Logging**: Python logging with custom formatters  
+- **Concurrency**: Threading (multi-threaded real-time processing)  
+- **Date/Time**: python-dateutil, pytz  
+
 
 ## Quick Start
 
@@ -30,7 +58,7 @@ python main.py
 ## Project Structure
 
 ```
-AI_Threat_Detector/
+DAIICT/
 ├── ingestion/          # Data collection modules
 ├── preprocessing/      # Data normalization and feature extraction
 ├── ml_models/         # Machine learning inference
